@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.cache.sqlite
+tests/
+.python-version
+*.pyc
