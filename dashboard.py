@@ -1,4 +1,4 @@
-# app.py - Dashboard COMPLETO (Versão A)
+
 import streamlit as st
 import openmeteo_requests
 import requests_cache
